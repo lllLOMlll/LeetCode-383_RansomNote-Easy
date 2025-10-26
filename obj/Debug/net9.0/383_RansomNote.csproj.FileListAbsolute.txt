@@ -1,0 +1,15 @@
+C:\Users\louis\Documents\Code\LeetCode\Easy\383_RansomNote\383_RansomNote\bin\Debug\net9.0\383_RansomNote.exe
+C:\Users\louis\Documents\Code\LeetCode\Easy\383_RansomNote\383_RansomNote\bin\Debug\net9.0\383_RansomNote.deps.json
+C:\Users\louis\Documents\Code\LeetCode\Easy\383_RansomNote\383_RansomNote\bin\Debug\net9.0\383_RansomNote.runtimeconfig.json
+C:\Users\louis\Documents\Code\LeetCode\Easy\383_RansomNote\383_RansomNote\bin\Debug\net9.0\383_RansomNote.dll
+C:\Users\louis\Documents\Code\LeetCode\Easy\383_RansomNote\383_RansomNote\bin\Debug\net9.0\383_RansomNote.pdb
+C:\Users\louis\Documents\Code\LeetCode\Easy\383_RansomNote\383_RansomNote\obj\Debug\net9.0\383_RansomNote.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\louis\Documents\Code\LeetCode\Easy\383_RansomNote\383_RansomNote\obj\Debug\net9.0\383_RansomNote.AssemblyInfoInputs.cache
+C:\Users\louis\Documents\Code\LeetCode\Easy\383_RansomNote\383_RansomNote\obj\Debug\net9.0\383_RansomNote.AssemblyInfo.cs
+C:\Users\louis\Documents\Code\LeetCode\Easy\383_RansomNote\383_RansomNote\obj\Debug\net9.0\383_RansomNote.csproj.CoreCompileInputs.cache
+C:\Users\louis\Documents\Code\LeetCode\Easy\383_RansomNote\383_RansomNote\obj\Debug\net9.0\383_RansomNote.sourcelink.json
+C:\Users\louis\Documents\Code\LeetCode\Easy\383_RansomNote\383_RansomNote\obj\Debug\net9.0\383_RansomNote.dll
+C:\Users\louis\Documents\Code\LeetCode\Easy\383_RansomNote\383_RansomNote\obj\Debug\net9.0\refint\383_RansomNote.dll
+C:\Users\louis\Documents\Code\LeetCode\Easy\383_RansomNote\383_RansomNote\obj\Debug\net9.0\383_RansomNote.pdb
+C:\Users\louis\Documents\Code\LeetCode\Easy\383_RansomNote\383_RansomNote\obj\Debug\net9.0\383_RansomNote.genruntimeconfig.cache
+C:\Users\louis\Documents\Code\LeetCode\Easy\383_RansomNote\383_RansomNote\obj\Debug\net9.0\ref\383_RansomNote.dll

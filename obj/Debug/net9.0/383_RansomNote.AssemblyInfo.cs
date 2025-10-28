@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("383_RansomNote")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+20cff42c80127571921d5b3b0161b929c1c26d06")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b58b49e8df5f833132f5dfa7df87281b596bf318")]
 [assembly: System.Reflection.AssemblyProductAttribute("383_RansomNote")]
 [assembly: System.Reflection.AssemblyTitleAttribute("383_RansomNote")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

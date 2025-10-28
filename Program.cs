@@ -3,23 +3,46 @@
     public bool CanConstruct(string ransomNote, string magazine)
     {
 
-        List<char> magazineChar = new List<char>();
+        // LOOP SOLUTION
+        // List<char> magazineChar = new List<char>();
 
-        for (int i = 0; i < magazine.Length; i++)
+        // for (int i = 0; i < magazine.Length; i++)
+        // {
+        //     magazineChar.Add(magazine[i]);
+        // }
+
+        // for (int i = 0; i < ransomNote.Length; i++)
+        // {
+        //     if (!magazineChar.Contains(ransomNote[i]))
+        //     {
+        //         return false;
+        //     }
+        //     else
+        //     {
+        //         magazineChar.Remove(ransomNote[i]);
+        //     }
+        // }
+
+        // return true;
+
+        // DICITONARY SOLUTION
+        Dictionary<char, int> dictionaryMagazine = new Dictionary<char, int>();
+
+        foreach (char c in magazine)
         {
-            magazineChar.Add(magazine[i]);
+            if (dictionaryMagazine.ContainsKey(c))
+                dictionaryMagazine[c]++;
+            else
+                dictionaryMagazine[c] = 1;
+
         }
 
-        for (int i = 0; i < ransomNote.Length; i++)
+        foreach (char c in ransomNote)
         {
-            if (!magazineChar.Contains(ransomNote[i]))
-            {
+            if (!dictionaryMagazine.ContainsKey(c) || dictionaryMagazine[c] == 0)
                 return false;
-            }
             else
-            {
-                magazineChar.Remove(ransomNote[i]);
-            }
+                dictionaryMagazine[c]--;
         }
 
         return true;
